@@ -1,8 +1,8 @@
 ---
 title: "Eureka An old Fashion Equation Solver"
 url: /Eureka/
-image: "documents/Eureka-1.png"
-thumbnail: documents/Eureka-1.png
+image: "/eureka/documents/Eureka-1.png"
+thumbnail: /eureka/documents/Eureka-1.png
 date: 2020-03-19T16:22:49+09:00
 draft: false
 categories:
