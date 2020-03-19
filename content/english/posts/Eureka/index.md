@@ -9,7 +9,7 @@ categories:
 - Software
 tags:
 - Engineering	
-- ifr
+- Simulation
 ---
 # Eureka An old Fashion Equation Solver
 During my studies (several years ago), I discovered the Equation solver TkSolver. Some days ago, I was trying to find a GNU equivalent to TkSolver as I wanted to perform some computations. My searches were unsuccessful (not exactly but I didn’t find a similar tool) but I found Eureka Solver which is an old solver (may be the first of this type).
@@ -30,7 +30,7 @@ Several websites (i.e. bitsavers.org) propose the pdf version of the Eureka The 
 
 Eureka could support some derivative equations but it is clearly not its force, don’t explicitly try to solve differential equation with him, it can’t.
 
-In conclusion, for hobbyist and day to day use, it is sufficient for it the user disregards the 90’s old interface and the not opensource. If you want a more advanced free tool, you can check Maxima and the OpenModelica.
+In conclusion, for hobbyist and day to day use, it is sufficient for it the user disregards the 90’s old interface and the not opensource. If you want a more advanced free tool, you can check [Maxima](http://maxima.sourceforge.net/) and the [OpenModelica](https://www.openmodelica.org/).
 
 ## Installation and use
 The installation is really straightforward. Just download Eureka from [Eureka Solver website](http://www.spinstop.com/roger/eureka.htm) and unzip in an appropriate directory. I recommend using a simple access directory (i.e. C:\Eureka), as we will have to mount this directory in DOSBox.
