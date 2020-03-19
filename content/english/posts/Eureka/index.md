@@ -1,6 +1,7 @@
 ---
 title: "Eureka An old Fashion Equation Solver"
 url: /Eureka/
+image: "documents/Eureka-1.png"
 date: 2020-03-19T16:22:49+09:00
 draft: false
 categories:
@@ -16,7 +17,7 @@ Eureka Solver (and TK solver) is build on the declarative programming approach w
 
 The declarative programming has a great interest when you have to solve multiple related equations because you will express the problem without consideration of the flow. The user has to write the equations and it is all. The software will compute a solution (or several) in regard to the inputs. The user does not need to consider the fact that parameters x shall be computed before parameters y nor to consider the fact the formula F has to be injected in the formula F1 before computation of F1…
 
-The declarative programming is a very good tool for engineers (mixing equations), finances (find the optimized solution,…) people without software development or heavy mathematical skills. With the declarative approach, the user focus on the *What* and not on the *How*.
+The declarative programming is a very good tool for engineers (mixing equations), finances (find the optimized solution,…) people without software development or heavy mathematical skills. With the declarative approach, the user focus on the _What_ and not on the _How_.
 
 ## The Eureka Solver
 Eureka was an equation solver produced by Borland in the 1980s. It ran under DOS (16bits). The author, Roger Schlafly, proposes to download and use Eureka as freeware for personal or educational use.
@@ -31,7 +32,7 @@ Eureka could support some derivative equations but it is clearly not its force, 
 In conclusion, for hobbyist and day to day use, it is sufficient for it the user disregards the 90’s old interface and the not opensource. If you want a more advanced free tool, you can check Maxima and the OpenModelica.
 
 ## Installation and use
-The installation is really straightforward. Just download Eureka from  Eureka Solver website and unzip in an appropriate directory. I recommend using a simple access directory (i.e. C:\Eureka), as we will have to mount this directory in DOSBox.
+The installation is really straightforward. Just download Eureka from [Eureka Solver website](http://www.spinstop.com/roger/eureka.htm) and unzip in an appropriate directory. I recommend using a simple access directory (i.e. C:\Eureka), as we will have to mount this directory in DOSBox.
 
 Install DosBox from the official website and launch it.
 
