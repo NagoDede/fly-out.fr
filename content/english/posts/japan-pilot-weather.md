@@ -9,8 +9,8 @@ tags:
 - fly	
 - weather
 - japan
-
 ---
+
 # Central Japan Weather briefing
 The Japan Weather Agency (JMA) provides several charts, forecasts and documents for the aeronautical operations.
 Navigation inside all the documents could be difficult when you don't know all the expressions, words and abbreviations used.

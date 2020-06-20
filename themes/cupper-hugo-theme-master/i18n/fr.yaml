@@ -1,0 +1,24 @@
+- id: skip_to_content
+  translation: skip to content
+- id: nav_main_navigation
+  translation: Main navigation
+- id: nav_button_menu
+  translation: Menu
+- id: discuss_show_comments_button
+  translation: Montrer les commentaires
+- id: discuss_comments_disabled
+  translation: Commentaires désactivés.
+- id: discuss_js_disabled
+  translation: Activer JavaScript pour voir les commentaires.
+- id: dark_theme
+  translation: "thème sombre:"
+- id: table_of_contents
+  translation: Table des matières
+- id: publish_date
+  translation: "Publication: "
+- id: last_updated
+  translation: "Mise à jour: "
+- id: tags
+  translation: "Tags:"
+- id: aria_label_tags
+  translation: tags

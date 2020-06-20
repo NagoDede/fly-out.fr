@@ -1,8 +1,7 @@
 baseurl = "https://fly-out.netlify.com/"
 languageCode = "en-us"
 defaultContentLanguage = "en" # en / zh-CN / ... (This field determines which i18n file to use)
-
-theme = "hugo-w3-simple"
+theme = "cupper-hugo-theme-master" #"hugo-w3-simple"
 disqusShortname = ""      # disqus_shortname
 googleAnalytics = ""      # UA-XXXXXXXX-X
 paginate = 12 #gridstyle use 3 column. so should be 3,6,9,12,15....
@@ -55,7 +54,7 @@ contentDir = "content/french"
       authorinfo = "<h4>par NagoyDede</h4>"
       licenseinfo = '<p class="w3-small">NagoyDede, un petit gars vivant quelque part sur la Terre. Article sous <a rel="license" href="http://creativecommons.org/licenses/by/4.0/" class="w3-text-white">知识共享署名 4.0 国际许可协议</a>进行许可。</p>'
       logotext = "Avions, Techniques et autres" # logo text
-      isso_baseurl=""  ##if you want to use isso as comment system,set your isso js baseurl here. It is like "https://isso.yourwebsite.com/" or "https://yourwebsite.com/isso/"
+      isso_baseurl="https://fly-out.fr/isso-master"  ##if you want to use isso as comment system,set your isso js baseurl here. It is like "https://isso.yourwebsite.com/" or "https://yourwebsite.com/isso/"
       isso_langcode="fr"
 [[languages.fr.menu.main]]
     name = "A propos"
@@ -104,7 +103,7 @@ contentDir = "content/french"
     # adsenseid="ca-pub-123456789"
     allowads = true
     logotext = "HUGO W3 SIMPLE" # logo text
-    footer = "&copy; [John Doe](https://johndoe.com) 2018 | [Github](https://github.com/johndoe) | [Twitter](https://twitter.com/johndoe)  | [RSS](/index.xml)"
+    footer = "&copy; [fly-out.fr](https://fly-out.Fr) 2020 | [Github](https://github.com/nagodede)  | [RSS](/index.xml)"
 
 
 [params.social]  # Set your social account here, if you don't have some accounts just comment them
@@ -112,7 +111,7 @@ contentDir = "content/french"
     #b-stack-overflow ="https://stackoverflow.com/users/12345678/john-doe"
     #c-twitter = "https://twitter.com/johndoe"
     #d-facebook = "https://www.facebook.com/johndoe"
-    e-github = "https://github.com/johndoe"
+    e-github = "https://github.com/nagodede "
     #f-youtube = "https://www.youtube.com/channel/12345678"
     #g-linkedin = "https://www.linkedin.com/johndoe"
     #h-google = "https://plus.google.com/12345678"

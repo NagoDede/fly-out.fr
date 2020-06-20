@@ -1,0 +1,134 @@
+baseURL: https://fly-out.netlify.com/
+languageCode: en-us
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: true
+title: FlyOut
+theme: cupper-hugo-theme-master
+googleAnalytics: UA-123456789-1
+disqusShortname: yourdiscussshortname
+enableGitInfo: true
+
+taxonomies:
+  tag: tags
+
+permalinks:
+  post: /:filename/
+
+imaging:
+  quality: 99
+  
+languages:
+    en:
+        weight : 0
+        languageName : English
+        contentDir : content/english
+    
+        params:
+            authorinfo: "<h4>Authored By NagoyDede</h4>"
+            licenseinfo: "<p class=\"w3-small\">NagoyDede, a good man living on the earth. This article is licensed under a <a rel=\"license\" href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"wz-text-white\">Creative Commons Attribution 4.0 International License</a>.</p>"
+            description: An accessibility-friendly Hugo theme, ported from the [original Cupper](https://github.com/ThePacielloGroup/cupper) project.
+            homeMetaContent: An accessibility-friendly Hugo theme, ported from the original Cupper project.
+            footer: Made with [Hugo](https://gohugo.io/). Themed by [Cupper](https://github.com/zwbetz-gh/cupper-hugo-theme). Deployed to [Netlify](https://www.netlify.com/).
+            cookie_info: This website uses cookies to ensure you get the best experience on our website. [Learn more](/privacy-policy/)
+        menu:
+            nav:
+                - name: Home
+                  url: /
+                  weight: 1
+                - name: Blog
+                  url: /posts/
+                  weight: 2
+                - name: Tags
+                  url: /tags/
+                  weight: 3
+                - name: Search
+                  url: /search/
+                  weight: 4
+                - name: About
+                  url: /about/
+                  weight: 5
+                - name: RSS
+                  url: /index.xml
+                  weight: 6
+    fr:
+        weight : 1
+        languageName : Français
+        contentDir : content/french
+    
+        params:
+            title: Flyout
+            authorinfo: "<h4>Redaction par NagoyDede</h4>"
+            licenseinfo: "<p class=\"w3-small\">NagoyDede, a good man living on the earth. This article is licensed under a <a rel=\"license\" href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"wz-text-white\">Creative Commons Attribution 4.0 International License</a>.</p>"
+            description: An accessibility-friendly Hugo theme, ported from the [original Cupper](https://github.com/ThePacielloGroup/cupper) project.
+            homeMetaContent: An accessibility-friendly Hugo theme, ported from the original Cupper project.
+            footer: Mise en oeuvre grace à [Hugo](https://gohugo.io/). Thème [Cupper](https://github.com/zwbetz-gh/cupper-hugo-theme). Déploiement [Netlify](https://www.netlify.com/).
+            cookie_info: Ce site utilise des cookies. [Learn more](/privacy-policy/)
+        menu:
+            nav:
+                - name: Home
+                  url: /
+                  weight: 1
+                - name: Blog
+                  url: /fr/posts/
+                  weight: 2
+                - name: Tags
+                  url: /tags/
+                  weight: 3
+                - name: Search
+                  url: /search/
+                  weight: 4
+                - name: About
+                  url: /about/
+                  weight: 5
+                - name: RSS
+                  url: /index.xml
+                  weight: 6
+params:
+  
+  # For more date formats see https://gohugo.io/functions/format/
+  dateFormat: Jan 2, 2006
+  codePenUser: someUser
+  katex: true
+  darkThemeAsDefault: false
+  hideHeaderLinks: false
+  # A list of custom css files can be provided, which must be placed inside
+  # 'static/'.
+  # This is useful to override just specific css classes, instead of copying
+  # the entire theme's css file to your own site.
+  # Usage:
+  # customCss:
+  #   - css/foo.css # relative path starting from static/
+  #- css/bar.css
+
+
+
+markup:
+  defaultMarkdownHandler: goldmark
+  goldmark:
+    extensions:
+      definitionList: true
+      footnote: true
+      linkify: true
+      strikethrough: true
+      table: true
+      taskList: true
+      typographer: true
+    parser:
+      attribute: true
+      autoHeadingID: true
+    renderer:
+      hardWraps: false
+      unsafe: true
+      xHTML: false
+  highlight:
+    codeFences: false
+    hl_Lines: ""
+    lineNoStart: 1
+    lineNos: false
+    lineNumbersInTable: true
+    noClasses: true
+    style: monokai
+    tabWidth: 4
+  tableOfContents:
+    endLevel: 6
+    startLevel: 2
