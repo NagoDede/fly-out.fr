@@ -1,4 +1,4 @@
-baseURL: https://fly-out.netlify.app/
+baseURL: http://fly-out.netlify.app/
 languageCode: en-us
 defaultContentLanguage: en
 defaultContentLanguageInSubdir: true
