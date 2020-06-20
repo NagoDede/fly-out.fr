@@ -1,7 +1,6 @@
 ---
 title: "Japan Pilot Weather"
 date: 2020-02-22T16:22:49+09:00
-<<<<<<< HEAD
 draft: false
 categories:
 - Japan 
@@ -10,8 +9,8 @@ tags:
 - fly	
 - weather
 - japan
----
 
+---
 # Central Japan Weather briefing
 The Japan Weather Agency (JMA) provides several charts, forecasts and documents for the aeronautical operations.
 Navigation inside all the documents could be difficult when you don't know all the expressions, words and abbreviations used.
@@ -58,8 +57,5 @@ link="https://www.jma.go.jp/jmh/wmapimgs/lrg_12_fsas48.png" >}} |
 My advice: you should use the Hourly atmospheric analysis instead.
 You can find the FXJP85 runs here:
 00z run: http://www.jma.go.jp/jp/metcht/pdf/kosou/fxjp854_00.pdf
-=======
-draft: true
----
->>>>>>> eeb7baf1096480e89cb8a83f10d05e65abfc1f36
 
+12z run: http://www.jma.go.jp/jp/metcht/pdf/kosou/fxjp854_12.pdf
