@@ -83,7 +83,7 @@ languages:
                   url: /search/
                   weight: 5
                 - name: A-propos de l'auteur
-                  url: /whoIam/
+                  url: /fr/pages/whoiam/
                   weight: 2
                 - name: RSS
                   url: /index.xml
