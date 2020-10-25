@@ -24,7 +24,7 @@ Si vous souhaitez me contacter, vous pouvez me contacter par le formulaire propo
 
 ## Mes origines  
 J'ai grandi en région Rhône-Alpes, au pied du Vercors, dans un petit hameau un peu isolé et entouré de noyers. Un lieu agréable pour apprendre à se débrouiller, bricoler, faire des cabanes, explorer la forêt, etc. Une enfance que l'on pourrait facilement classifier d'heureuse, loin des tumultes et du brouhaha des grandes villes.  
-![Au pied du Vercors](/images/IMG_20170813_163048.jpg "Au pied du Vercors")
+![Au pied du Vercors](/images/IMG_20170813_163048-thb.jpg "Au pied du Vercors")
 
 ## Les années 80, la naissance de ma passion pour l'aéronautique
 Je suis tombé dans la passion de l'aviation lorsque j'avais 7 ou 8 ans, certainement après un baptême de l'air ou la venue du Concorde à l'aéroport de Grenoble St Geoirs (ou les deux en même temps).  
@@ -50,8 +50,9 @@ L'informatique évolue rapidement et je découvre les processeurs 386 et 486 (ac
 <div style="display: flex;   justify-content: center;">
 <img src="/images/cd-rom-aol3.jpg" style="width:150px" title="Les CDs pour naviguer simplement...">  
 <img src="/images/cd-rom-club-internet.jpg" style="width:150px" title="Les CDs pour naviguer simplement...">  
-</div>
-Internet débute, limité par un modem 56K et les forfaits _"gratuits"_, _"tout compris"_, AOL, Compuserve, Infoni... là aussi de nombreux essais et bidouillages (notamment à base de fil électrique utilisé comme ligne de tir et récupéré après les grands feux d'artifice).  
+</div>  
+
+Internet débute, limité par un modem 56K et les forfaits *"gratuits"*, *"tout compris"*, AOL, Compuserve, Infoni... là aussi de nombreux essais et bidouillages (notamment à base de fil électrique utilisé comme ligne de tir et récupéré après les grands feux d'artifice).  
 
 Je m'initie à l'assembleur (sans réél succès) et à l'électronique grâce à des livres récupérés et aux quelques sites web accessibles.  Je m'intéresse au hacking (black, grey or white hat, vous ne le saurez pas....).  
 
@@ -134,10 +135,10 @@ Pari tenu, j'ai eu l'ATPL théorique en moins d'un an, sans anicroche.
 Bien entendu, je continue de voler réguliérement (entre 40h et 50h par an). Je fais un petit tour de France en moins de 48h, des vols au dessus des chateaux Cathares, le viaduc de Millau, les Pyrénées, les Alpes,...
 
 <div style="text-align: center; display: block; margin-left: auto;   margin-right: auto; " >
-<img src="/images/IMG_2005-1.jpg" title="Forteresse Cathare - Quéribus  
+<img src="/images/IMG_2005-1-thb.jpg" title="Forteresse Cathare - Quéribus  
 Posé sur un piton rocheux de calcaire, Quéribus est nommé la « citadelle du vertige »  . Les murs se confondent avec la crête rocheuse de la montagne. L’essentiel de l’édifice a été construit au XIII ème siècle . Après la chûte de Montségur, le château de Quéribus est le dernier ilôt de la résistance cathare en 1255." style="width: 350px; ">  
 <img src="/images/P1000741.jpg" title="Petit Vol en formation" style="width: 350px">  
-<img src="/images/2010-12-04 11.38.30.jpg" title="Les Pyrénées" style="width: 350px;">  
+<img src="/images/2010-12-04 11.38.30-thb.jpg" title="Les Pyrénées" style="width: 350px;">  
 </div>
 
 Pour mon CPL et la formation CPL-IR/ME, j'ai choisi l'école _Aéralp_ (à Grenoble St Geoirs) notamment pour des raisons pratiques (c'est ma région d'origine et l'école est une petite structure dans laquelle il me sera plus facile de m'adapter).  
@@ -155,15 +156,15 @@ Je poursuis donc dans l'ingénierie et les analyses safety et je tire crédit au
 
 Je vole régulièrement sur un bimoteur avec un industriel de la région toulousaine. Je visite ainsi quelques coins de la France, monte mes heures et profite de la disponibilité de l'avion pour maintenir mes qualifications.
 
-<img src="/images/2016-07-01_08-02-27_HDR.jpg" style="width: 350px; display: block; margin-left: auto;  margin-right: auto; ">  
+<img src="/images/2016-07-01_08-02-27_HDR-thb.jpg" style="width: 350px; display: block; margin-left: auto;  margin-right: auto; ">  
 
 Cependant, je ressens le besoin d'un renouveau, et j'embarque, avec ma femme, pour le Japon...
 
 ## L'aventure japonaise
 <div style="text-align: center; display: block; margin-left: auto;   margin-right: auto" >
-<img src="/images/IMG_20180819_134759.jpg" style="width: 350px" title="jardin japonais"> 
-<img src="/images/IMG_20191109_163741.jpg" style="width: 350px" title="jardin japonais"> 
-<img src="/images/IMG_20191110_112321_HDR.png" style="width: 350px" title="jardin japonais">
+<img src="/images/IMG_20180819_134759-thb.jpg" style="width: 500px" title="jardin japonais"> 
+<img src="/images/IMG_20191109_163741-thb.jpg" style="width: 350px" title="jardin japonais"> 
+<img src="/images/IMG_20191110_112321_HDR-thb.png" style="width: 350px" title="jardin japonais">
 </div>
 
 Je n'avais jamais prévu de vivre au Japon...  Le pays et sa culture ne m'attiraient pas spécifiquement et cela restait un pays inconnu, à l'autre bout du monde. Mais cela me donnait aussi l'occasion de remettre les pendules à l'heure et découvrir les quatre phases du [choque culturel](https://medium.com/global-perspectives/the-4-stages-of-culture-shock-a79957726164).  
@@ -177,7 +178,7 @@ Face à ce bouleversement culturel et aux incompréhensions qui peut en résulte
 Le Japon est une terre de contraste, mêlant la douceur de vivre à la rudesse des éléments (le calme apparent du printemps et de l'automne, alors que l'été est difficilement supportable et les hivers rigoureux. Un ciel bleu pendant plusieurs jours brutalement interrompu par les typhons. Un rythme de vie bien organisé alors que tout peut basculer à cause d'un tremblement de terre...).  
 
 Du fait de la naissance de mes deux enfants, j'ai découvert que le Japon est un pays qui met en place de nombreuses solutions pour les parents de jeunes enfants. Je citerai notamment les tables à langer et les porte-bébés un peu partout, y compris dans les toilettes pour hommes, la santé gratuite pour les enfants jusqu'à 16 ans (en fonction de la région / commune). Il y a ainsi une multitude de petits détails que l'on remarque lorsqu'ils disparaissent (et font donc cruellement défaut lors de nos retours en France).  
-<img src="/images/IMG_20180819_172619.jpg" style="width: 350px; display: block; margin-left: auto;  margin-right: auto; " title="Toilettes bien équipée">  
+<img src="/images/IMG_20180819_172619-thb.jpg" style="width: 350px; display: block; margin-left: auto;  margin-right: auto; " title="Toilettes bien équipée">  
 
 Je fais partie des rares étrangers à avoir une licence de pilote japonaise. Il m'a fallu environ 8 mois de démarche, un examen théorique, je ne sais combien de photocopies de mon carnet de vol et une visite médicale classe II qui doit surclasser les standards de la classe I européenne. Cependant, je n'ai pas la compétence radio langue anglaise attachée à ma licence japonaise (il faut passer une semaine à Tokyo avec les élèves pilotes de ligne, ce qui a un coût non négligeable). Par conséquent, je me dois de voler avec une personne ayant cette compétence (de toute façon, même après plusieurs années au Japon, je ne me sens pas à l'aise faire face au japanenglish qui est parfois de rigueur sur certaines plateformes).  
 
@@ -190,4 +191,4 @@ D'un point de vue professionnel, le projet sur lequel j'étais était ambitieux.
 J'ai techniquement beaucoup progressé, car tout était à reprendre ou à bâtir. Cela amène à de nombreuses questions pour lesquelles il faut fournir des réponses.  C'est ainsi que je me suis replongé dans les tréfonds de l'ARP4761, les calculs de probabilités, construit quelques outils logiciels pour faciliter les analyses tout en m'assurant que nous identifions et mettions bien les moyens pour valider les sévérités des défaillances identifiées (un sujet délicat sur les commandes de vol).  
 La crise du Covid change notre contexte de retour en France (ou Europe) sans pour autant changer nos plans (la date de retour était prévue). Je garde de cette expérience de très bons souvenirs et reviens avec une vision différente de moi même, de mon couple, de la famille que nous formons, du Japon et de la France.
 
-<img src="/images/P8281969.jpg" style="width: 500px; display: block; margin-left: auto;  margin-right: auto; "> 
+<img src="/images/P8281969-thb.jpg" style="width: 750px; display: block; margin-left: auto;  margin-right: auto; "> 

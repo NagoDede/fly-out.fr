@@ -1,0 +1,40 @@
+
+<table style="width:auto">
+{{ $docs := .Page.Resources.Match "documents/*" }}
+{{ $previous := "full"}}
+{{ range sort $docs "Name" }}
+  
+    {{$fileName := .}}
+    {{$displayName := strings.TrimPrefix "documents/" $fileName}}
+    {{$displayName = strings.TrimSuffix ".pdf" $displayName}}
+    {{$icaoName := substr $displayName 0 4}}
+    {{ if strings.HasSuffix $fileName "chart.pdf" }}
+        {{if eq $previous "full"}}
+            <tr>
+                <td>{{$icaoName}}</td>
+                <td><a href="{{ .RelPermalink }}">charts</a></td>
+        {{else}}
+                <tr>
+                    <td>{{$icaoName}}</td>
+                    <td><a href="{{ .RelPermalink }}">charts</a></td>
+                </tr>
+        {{end}}
+        {{ $previous = "chart"}}
+    {{ end }}
+    {{if strings.HasSuffix $fileName "full.pdf" }}
+        {{if eq $previous "chart"}}
+            <td><a href="{{ .RelPermalink }}">full</a></td>
+            </tr>
+        {{else}}
+            <tr>
+                <td>{{$icaoName}}</td>
+                <td>N/A</td>
+                <td><a href="{{ .RelPermalink }}">full</a></td>
+            </tr>
+        {{ end }}
+        {{ $previous = "full"}}
+    {{end}}
+
+
+{{ end }}
+</table>

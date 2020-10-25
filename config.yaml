@@ -53,6 +53,9 @@ languages:
                 - name: RSS
                   url: /index.xml
                   weight: 6
+                - name: Japan AIP
+                  url: /Aip/Japan
+                  weight: 7
     fr:
         weight : 1
         languageName : Français
@@ -88,6 +91,9 @@ languages:
                 - name: RSS
                   url: /index.xml
                   weight: 6
+                - name: Japan AIP
+                  url: /Aip/Japan
+                  weight: 7
 
 markup:
   defaultMarkdownHandler: goldmark
