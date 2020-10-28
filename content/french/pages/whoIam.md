@@ -63,7 +63,7 @@ Je comprends que l'informatique, et les systémes associés, donnent sur un mond
 Les années 2000 sont une période dense. Je passe du bachelier à l'ingénieur et du morpion de cabine au pilote.  
 
 J'ai suivi la voie classique des ingénieurs français: première et terminale scientifique, le Bac, Math Sup... La physique et la chimie sont mes meilleurs atouts durant toutes ces années en me permettant d'être major de promo dans ces matières (tout du moins, jusqu'à ce qu'arrive la chimie organique).  
-Cet aussi la découverte de la corélation entre l'investissement dans l'apprentissage et les résultats. Pour réussir, il me faut non seulement apprendre mais il me faut surtout être efficace dans cet apprentissage.  Cela-ce traduit par la nécessité d'un rythme de vie équilibré. Impossible de passer des jours derrière un cahier et d'être efficace, sans passer du temps à faire un peu de sport, dormir (au moins le minimum), manger (bien), de voir ses amis... 
+C'est aussi la découverte de la corélation entre l'investissement dans l'apprentissage et les résultats. Pour réussir, il me faut non seulement apprendre mais il me faut surtout être efficace dans cet apprentissage.  Cela-ce traduit par la nécessité d'un rythme de vie équilibré. Impossible de passer des jours derrière un cahier et d'être efficace, sans passer du temps à faire un peu de sport, dormir (au moins le minimum), manger (bien), de voir ses amis... 
 
 >    Si pour certains, les classes préparatoires ont été une souffrance. Ce ne fut absolument pas mon cas.  
 >    Peut-être était-ce par ce que je n'étais pas dans une de ces grosses prépa et que nous avions une très bonne ambiance de promo ?  
@@ -142,7 +142,7 @@ Posé sur un piton rocheux de calcaire, Quéribus est nommé la « citadelle du 
 </div>
 
 Pour mon CPL et la formation CPL-IR/ME, j'ai choisi l'école _Aéralp_ (à Grenoble St Geoirs) notamment pour des raisons pratiques (c'est ma région d'origine et l'école est une petite structure dans laquelle il me sera plus facile de m'adapter).  
-Le CPL à été nerveusement difficile et fatiguant.  
+Le CPL a été nerveusement difficile et fatiguant.  
 Les derniers vols m'ont permis de découvrir les effets de surcharge mentale (une sorte de "burn out"). 
 >Cette surcharge mentale est telle que l'on est propulsé à des années-lumière derrière l'avion.  Dans un tel état, être dans une machine et ne plus comprendre ce qu'il se passe, c'est dangereux et souvent mortel.  
 >Autant découvrir les effets avec une personne bienveillante à ses côtés.  
@@ -167,11 +167,11 @@ Cependant, je ressens le besoin d'un renouveau, et j'embarque, avec ma femme, po
 <img src="/images/IMG_20191110_112321_HDR-thb.png" style="width: 350px" title="jardin japonais">
 </div>
 
-Je n'avais jamais prévu de vivre au Japon...  Le pays et sa culture ne m'attiraient pas spécifiquement et cela restait un pays inconnu, à l'autre bout du monde. Mais cela me donnait aussi l'occasion de remettre les pendules à l'heure et découvrir les quatre phases du [choque culturel](https://medium.com/global-perspectives/the-4-stages-of-culture-shock-a79957726164).  
+Je n'avais jamais prévu de vivre au Japon...  Le pays et sa culture ne m'attiraient pas spécifiquement et cela restait un pays inconnu, à l'autre bout du monde. Mais cela me donnait aussi l'occasion de remettre les pendules à l'heure et découvrir les quatre phases du [choc culturel](https://medium.com/global-perspectives/the-4-stages-of-culture-shock-a79957726164).  
 
 La confrontation à une langue, une culture, une nourriture et des risques (tremblements de terre, tsunamis...) sans d'équivalents en France et en Europe impose une réelle nécessité d'adaptation. De ce fait, l'expatriation fut une expérience très enrichissante car elle m’oblige à prendre de la distance et à adopter un nouveau regard en réfléchissant sur moi-même, les autres, nos cultures respectives…  
 
-La distance avec la famille et les amis (et la crise du Covid) obligent à ce recentre sur le noyau familial. On se doit d’être autonome sur de nombreux points (sauf le fromage). Si une difficulté survient (ce qui peut arriver, le Japon n’est pas dénué de risques), des individus à 10 000 km, ne pourrons rien et ne nous pourrons que compter sur nous même. Il nous faut donc nécessairement prévoir une multitude de choses (les enveloppes de billets, des points de ralliement au cas où l’on serait séparé,…) mais également être attentif au bonheur et souhaits de tout le monde.  
+La distance avec la famille et les amis (et la crise du Covid) oblige à se recentrer sur le noyau familial. On se doit d’être autonome sur de nombreux points (sauf le fromage). Si une difficulté survient (ce qui peut arriver, le Japon n’est pas dénué de risques), des individus à 10 000 km, ne pourront rien et ne nous pourrons que compter sur nous même. Il nous faut donc nécessairement prévoir une multitude de choses (les enveloppes de billets, des points de ralliement au cas où l’on serait séparé,…) mais également être attentif au bonheur et souhaits de tout le monde.  
 
 Face à ce bouleversement culturel et aux incompréhensions qui peut en résulter, il faut continuellement s'adapter, se remettre en question et être patient sur bien des aspects.  Les petits soucis du quotidien peuvent réellement devenir éreintants (chercher pendant des heures du beurre ou ne pas réussir à faire se comprendre sur une simple formulation). Cependant, le Japon offre une multitude de services et de petits détails qui permettent de simplifier le quotidien et de rendre celui-ci plus agréable (des trains à l'heure et des toilettes toujours propres notamment).  
 

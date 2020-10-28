@@ -40,5 +40,12 @@
   {{ if .IsHome }}
     {{ $title = .Site.Title }}
   {{ end }}
+
+  <script type="text/javascript">
+    function insertText () {
+      document.getElementById('td1').innerHTML = "Some text to enter";
+    }
+</script>
+
   <title>{{ $title }}</title>
 </head>

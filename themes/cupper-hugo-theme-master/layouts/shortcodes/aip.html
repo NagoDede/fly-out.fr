@@ -1,40 +1,62 @@
+{{ $info := .Page.Resources.GetMatch "documents/info.json" }}
 
-<table style="width:auto">
+<!-- Load the names of the airports from json file. 
+    Can not be retrieved efficiently by Hugo.
+!-->
+<script type="text/javascript">
+    loadAirportsData ("{{ $info.Permalink }}");
+</script>
+
+<br><b>Effective Date: <span id="effectiveDate"></span></b></br>
+Process Date: <span id="processDate"></span>
+
+<table  style="width:auto">
 {{ $docs := .Page.Resources.Match "documents/*" }}
 {{ $previous := "full"}}
-{{ range sort $docs "Name" }}
-  
-    {{$fileName := .}}
-    {{$displayName := strings.TrimPrefix "documents/" $fileName}}
-    {{$displayName = strings.TrimSuffix ".pdf" $displayName}}
-    {{$icaoName := substr $displayName 0 4}}
-    {{ if strings.HasSuffix $fileName "chart.pdf" }}
-        {{if eq $previous "full"}}
+{{- range sort $docs "Name" -}}
+    {{- $fileName := . -}}
+    {{/*Generate the pdf shortcuts and display names */}}
+    {{- $displayName := strings.TrimPrefix "documents/" $fileName -}}
+    {{- $displayName = strings.TrimSuffix ".pdf" $displayName -}}
+    {{/* It assumes the ICAO code is the first letters */}}
+    {{- $icaoName := substr $displayName 0 4 -}}
+    {{/* By default the airport name is not defined.*/}}
+    {{ $aptname := "not defined" -}}
+    {{/* Loads the charts pdf files
+        Some airports do not have charts. We have to adapt the generation
+        to consider this case. This is done by checking the kind 
+        (chart or full) of the previous pdf file.    
+        */}}
+    {{- if strings.HasSuffix $fileName "chart.pdf" }}
+        {{- if eq $previous "full" -}}
             <tr>
                 <td>{{$icaoName}}</td>
+                <td id="{{$icaoName}}"></td>
                 <td><a href="{{ .RelPermalink }}">charts</a></td>
-        {{else}}
+        {{- else -}}
                 <tr>
                     <td>{{$icaoName}}</td>
+                    <td id="{{$icaoName}}"></td>
                     <td><a href="{{ .RelPermalink }}">charts</a></td>
                 </tr>
-        {{end}}
-        {{ $previous = "chart"}}
-    {{ end }}
-    {{if strings.HasSuffix $fileName "full.pdf" }}
-        {{if eq $previous "chart"}}
+        {{- end -}}
+        {{- $previous = "chart" -}}
+    {{- end -}}
+    {{- if strings.HasSuffix $fileName "full.pdf" -}}
+        {{- if eq $previous "chart" -}}
             <td><a href="{{ .RelPermalink }}">full</a></td>
             </tr>
-        {{else}}
+        {{- else -}}
             <tr>
                 <td>{{$icaoName}}</td>
+                <td id="{{$icaoName}}"></td>
                 <td>N/A</td>
                 <td><a href="{{ .RelPermalink }}">full</a></td>
             </tr>
-        {{ end }}
-        {{ $previous = "full"}}
-    {{end}}
+        {{- end -}}
+        {{- $previous = "full" -}}
+    {{- end -}}
+{{- end -}}
 
 
-{{ end }}
 </table>
