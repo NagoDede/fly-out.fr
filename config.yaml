@@ -48,7 +48,7 @@ languages:
                   url: /search/
                   weight: 5
                 - name: Who I am?
-                  url: /whoIam/
+                  url: /pages/whoIam/
                   weight: 2
                 - name: RSS
                   url: /index.xml
