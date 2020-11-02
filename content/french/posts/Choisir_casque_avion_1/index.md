@@ -58,12 +58,12 @@ Ainsi, pour un monomoteur avec une hélice bipale, on devrait trouver des pics d
 
 Cette analyse succinte est comparable au spectrogramme obtenu par la NASA, qui présente clairement les pics de fréquences 80Hz, 120Hz et 240Hz  (issu du document [General Aviation Interior Noise: Part III –Noise Control Measure Evaluation – NASA](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.78.2726&rep=rep1&type=pdf))
 
-![Spectre monomoteur hélice bipale (NASA)](documents/twoblades.PNG)
+![Spectre monomoteur hélice bipale (NASA)](documents/twoblades.png)
 
 Pour un monomoteur tripale, on devrait trouver des pics de fréquences à 40Hz, 120Hz (fm3+fe1+ft1) , 240Hz (fm6 + fe2 + ft2)… correspondants aux fréquences en Italique.
 
 C’est ce que l’on retrouve globalement sur le diagramme suivant:
-![Spectre monomoteur hélice tripale (NASA)](documents/threeblades.PNG)
+![Spectre monomoteur hélice tripale (NASA)](documents/threeblades.png)
 
 Bien entendu, ceci reste valable pour un appareil équipé d’un réducteur (par exemple les appareils équipés de moteur Rotax).  
 Le moteur tourne a un régime plus élevé (environ 4000 / 5000 RPM), mais via le réducteur, l’hélice tourne à un régime proche de 2300/2400 RPM.  
