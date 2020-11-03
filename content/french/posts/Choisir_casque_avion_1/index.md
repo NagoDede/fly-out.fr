@@ -1,5 +1,5 @@
 ---
-title: Choisir son casque avion
+title: Choisir son casque avion (1) - Les bruits
 date: 2017-08-19T16:22:49+09:00
 draft: false
 categories:
@@ -64,6 +64,16 @@ Pour un monomoteur tripale, on devrait trouver des pics de fréquences à 40Hz, 
 
 C’est ce que l’on retrouve globalement sur le diagramme suivant:
 ![Spectre monomoteur hélice tripale (NASA)](documents/threeblades.png)
+
+Voilà pour la théorie. Dans la pratique, voici ce que j'obtiens dans la cabine d'un Piper Malibu 310P (6 cylindres, hélice bipale) avec l'application *Spectroid* installé sur mon smartphone.  
+<p >
+<img src="documents/full_spectrum.png" alt= "Full spectrum" title="2400RPM Full audio spectrum" style="width: 500px; display: block; margin-left: auto;  margin-right: auto; " />  
+<img src="documents/2300RPM.png" alt= "2300RPM spectrum" title="2300RPM audio spectrum (0-300Hz)" style="width: 500px; display: block; margin-left: auto;  margin-right: auto"/>  
+<img src="documents/2400RPM.png" alt= "2400RPM spectrum" title="2400RPM audio spectrum (0-300Hz)"style="width: 500px; display: block; margin-left: auto;  margin-right: auto"/> 
+</p>
+
+On identifie bien que les sources de bruits sont dans les basses fréquences, avec une augmentation significative de la puissance pour des fréquences inférieures à 2500Hz (pour être plus précis, il faudrait un autre type de matériel, à commencer par des micros convenablement calibrés).  
+On retrouve bien le bruit d'hélice, avec une fréquence en RPM / 60 * Nb Pales (soit 80Hz à 2400RPM, 77Hz à 2300RPM) , ainsi que le bruit d'échappement à 120Hz (à 2400RPM). Je n'ai pas vraiment d'explication pour le pic à 180Hz. Peut-être un élément que j'ai négligé (ventilation,...). On identifie bien les harmoniques à 160Hz (hélice) et 240Hz (échappement). 
 
 Bien entendu, ceci reste valable pour un appareil équipé d’un réducteur (par exemple les appareils équipés de moteur Rotax).  
 Le moteur tourne a un régime plus élevé (environ 4000 / 5000 RPM), mais via le réducteur, l’hélice tourne à un régime proche de 2300/2400 RPM.  
