@@ -56,6 +56,9 @@ languages:
                 - name: Japan AIP
                   url: /Aip/Japan
                   weight: 7
+                - name: Japan Pilot Weather (Central Japan)
+                  url: /pages/japan-pilot-weather
+                  weight: 8
     fr:
         weight : 1
         languageName : Français
