@@ -5,7 +5,6 @@ draft: false
 categories:
 - Aeronautique
 - Etudes
-
 ---
 L’emport des canots de sauvetage n’est pas toujours obligatoire (cela dépend de la distance et de l’appréciation du commandant de bord dans le cas des vols non commerciaux – voir l’un de mes premiers posts ainsi que l‘EU-OPS).
 ## Différents types de canots
