@@ -117,14 +117,17 @@ markup:
       unsafe: true
       xHTML: false
   highlight:
+#    codeFences: false
+    anchorLineNos: false
     codeFences: false
     hl_Lines: ""
+    lineAnchors: ""
     lineNoStart: 1
-    lineNos: false
+    lineNos: true
     lineNumbersInTable: true
     noClasses: true
-    style: monokai
-    tabWidth: 4
+    style: monokailight
+    tabWidth: 2
   tableOfContents:
     endLevel: 6
     startLevel: 2
