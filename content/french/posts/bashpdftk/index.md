@@ -1,7 +1,7 @@
 ---
 title: "Marquer ses PDFs avec PDFTK et un script bash"
 date: 2021-01-31T12:35:23+01:00
-draft: true
+draft: false
 ---
 J’ai, pour les besoins d’une association, scanné plusieurs milliers de pages de documents et ceux-ci sont stockés sur un serveur Debian accessible aux membres. Ces documents ne sont pas confidentiels, mais l’association n’apprécierait pas que ses documents se retrouvent facilement sur le net et surtout sans contrôle de diffusion. Cette diffusion pouvant être le résultat d’une faute d’un des membres (celui-ci ayant décidé de distribuer des documents à des extérieurs), soit une erreur (serveur mal protégé,…). Afin de limiter l’étendu des dégâts, à l’aide de PDFTk et d’un script de ma composition, j’ai ‘watermaké’ (mis un filigrane) les documents PDF afin de rendre clairement visible l’origine des documents.  
 Dans le poste qui suit, je vais vous expliquer en quelques lignes les outils utilisés, et l’organisation des données afin de pouvoir ‘watermaké’ facilement plusieurs centaines/milliers de documents PDF. Les documents originaux seront eux, inchangés.
