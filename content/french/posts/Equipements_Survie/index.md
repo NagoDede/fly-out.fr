@@ -1,7 +1,7 @@
 ---
 title: "Petit point sur les équipements de survie"
 date: 2021-01-18T16:22:49+09:00
-draft: true
+draft: false
 ---
 
 Si pour les vols au-dessus de notre beau territoire français on se limite à l’emport de la balise ELT, il est également bon de se rappeler que des équipements supplémentaires peuvent (doivent) être emportés lors de vols spécifiques (survol de l’eau, territoires désertiques, …).
