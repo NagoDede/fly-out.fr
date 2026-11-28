@@ -1,0 +1,5 @@
+# Click-Once directory
+public/
+#content/english/aip/japan/documents/
+.hugo_build.lock
+

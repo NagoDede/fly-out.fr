@@ -1,0 +1,78 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  {{ hugo.Generator }}
+  <link rel="canonical" href="{{ .Permalink }}">
+
+  {{ if .IsHome }}
+    {{ with .Site.Params.homeMetaContent }}
+      <meta name="description" content="{{ . | plainify }}">
+    {{ end }}
+  {{ end }}
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#000000">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="stylesheet" href="{{ "css/prism.css" | absURL }}" media="none" onload="this.media='all';">
+
+  {{ $templateStyles := resources.Get "css/template-styles.css" }}
+  {{ $styles := $templateStyles | resources.ExecuteAsTemplate "css/styles.css" . }}
+  <link rel="stylesheet" type="text/css" href="{{ $styles.Permalink }}">
+
+  {{ range .Site.Params.customCss -}}
+    <link rel="stylesheet" href="{{ . | absURL }}">
+  {{- end }}
+
+  <style id="inverter" media="none">
+    .intro-and-nav, .main-and-footer { filter: invert(100%) }
+    * { background-color: inherit }
+    img:not([src*=".svg"]), .colors, iframe, .demo-container { filter: invert(100%) }
+  </style>
+
+  {{ $title := print .Title " | " .Site.Title }}
+  {{ if .IsHome }}
+    {{ $title = .Site.Title }}
+  {{ end }}
+
+  <script type="text/javascript">
+
+    /*
+    * Loads the aip generation dates and the airports names.
+    * The function is used as a work around a Hugo behavior.
+    * It looks like Hugo is unable to load efficiently the json file,
+    * as it didn't retrieve the loccal file but tries to load url, but the file is not
+    * available on the server during the generation process...
+    * As javascript runs on client side, there is no so much problem.
+    */
+    function loadAirportsData (json) {
+      fetch(json)
+        .then(response => response.json())
+        .then(json => {
+          //Defines the effective Date
+          let output = document.getElementById("effectiveDate");
+          output.textContent = json.EffectiveDate;
+          //Defines the process Date (time of data aip extraction)
+          output = document.getElementById("processDate");
+          output.textContent = json.ProcessDate;
+          //Gets the airports definitions.
+          return json.Airports;
+        })
+        .then(airports => {
+          //Run accross the airports and set the names in the appropriate cell.
+          for (const apt of airports) {
+            let output = document.getElementById(apt.Icao);
+            output.textContent = apt.Title;
+          }
+          })
+    }
+</script>
+
+  <title>{{ $title }}</title>
+</head>

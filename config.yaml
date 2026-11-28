@@ -1,0 +1,135 @@
+baseURL: https://nagodede.github.io
+languageCode: en-us
+defaultContentLanguage: en
+#defaultContentLanguageInSubdir: true
+title: Fly-Out
+theme: cupper-hugo-theme-master
+googleAnalytics: UA-123456789-1
+disqusShortname: fly-out-fr
+enableGitInfo: true
+
+taxonomies:
+  tag: tags
+
+permalinks:
+  post: /:filename/
+
+imaging:
+  quality: 99
+  
+languages:
+    en:
+        weight : 0
+        languageName : English
+        contentDir : content/english
+    
+        params:
+            authorinfo: "<h4>Authored By NagoyDede</h4>"
+            licenseinfo: "href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"wz-text-white\">Creative Commons Attribution 4.0 International License</a>.</p>"
+            description: A blog about aircraft, safety and other technical subjects [version française](./fr/).
+            homeMetaContent: A blog about aircraft, safety and other technical subjects.
+            footer: Made with [Hugo](https://gohugo.io/). Themed by [Cupper](https://github.com/zwbetz-gh/cupper-hugo-theme). Deployed to [Github](https://www.github.com/).
+            cookie_info: This website does not use cookies to ensure you get the best experience on our website.
+            darkThemeAsDefault: true
+            dateFormat: Jan 2, 2006
+        menu:
+            nav:
+                - name: Home
+                  url: /
+                  weight: 1
+                - name: Blog
+                  url: /posts/
+                  weight: 3
+                - name: Tags
+                  url: /tags/
+                  weight: 4
+                #- name: Search
+                #  url: /search/
+                #  weight: 5
+                - name: Who I am?
+                  url: /pages/whoIam/
+                  weight: 2
+                #- name: RSS
+                #  url: /index.xml
+                #  weight: 6
+                - name: Japan AIP
+                  url: /Aip/Japan
+                  weight: 7
+                - name: Central Japan Weather
+                  url: /pages/japan-pilot-weather
+                  weight: 8
+                - name: World NOTAM
+                  url: /notam/world
+                  weight: 9
+    fr:
+        weight : 1
+        languageName : Français
+        contentDir : content/french
+    
+        params:
+            title: Flyout
+            dateFormat: Jan 2, 2006
+            authorinfo: "<h4>Redaction par NagoyDede</h4>"
+            licenseinfo: "<p class=\"w3-small\">NagoyDede, a good man living on the earth. This article is licensed under a <a rel=\"license\" href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"wz-text-white\">Creative Commons Attribution 4.0 International License</a>.</p>"
+            description: Un blog pour parler aeronautique, safety et autre [English version](..)
+            homeMetaContent: Un blog pour parler aéronautique, safety et autre.
+            footer: Mise en oeuvre grace à [Hugo](https://gohugo.io/). Thème [Cupper](https://github.com/zwbetz-gh/cupper-hugo-theme).
+            cookie_info: Ce site utilise des cookies. [Learn more](/privacy-policy/)
+            darkThemeAsDefault: true
+        menu:
+            nav:
+                - name: Home
+                  url: /
+                  weight: 1
+                - name: Blog
+                  url: /fr/posts/
+                  weight: 3
+                - name: Tags
+                  url: /tags/
+                  weight: 4
+                #- name: Recherche
+                #  url: /search/
+                #  weight: 5
+                - name: A-propos de l'auteur
+                  url: /fr/pages/whoiam/
+                  weight: 2
+                #- name: RSS
+                #  url: /index.xml
+                #  weight: 6
+                - name: Japan AIP
+                  url: /Aip/Japan
+                  weight: 7
+
+markup:
+  defaultMarkdownHandler: goldmark
+  goldmark:
+    extensions:
+      definitionList: true
+      footnote: true
+      linkify: true
+      strikethrough: true
+      table: true
+      taskList: true
+      typographer: true
+    parser:
+      attribute: true
+      autoHeadingID: true
+    renderer:
+      hardWraps: false
+      unsafe: true
+      xHTML: false
+  highlight:
+#    codeFences: false
+    anchorLineNos: false
+    codeFences: false
+    hl_Lines: ""
+    lineAnchors: ""
+    lineNoStart: 1
+    lineNos: true
+    lineNumbersInTable: true
+    noClasses: true
+    style: monokailight
+    tabWidth: 2
+  tableOfContents:
+    endLevel: 6
+    startLevel: 2
